@@ -8,11 +8,22 @@
 
 ## Vision: Portal to Learn Flashcards English -> Chinese (Simplified)
 
-- How to implement this portal:
-  - configure Headroom globally, see <https://www.headroomlabs.ai/>
-  - setup Docker Sandbox for safe, unattended AI execution, see <https://www.docker.com/products/docker-sandboxes/>
-  - to interact with the repository in the sandbox, use VS Code SSH or similar
 - Angular SPA application, using the @cynthion/ngx-formidable library (developed in the sibling repository)
+  - Tooling configuration must follow the sibling repository, EnerQi:
+    - vs code settings
+    - typescript
+    - angular
+    - eslint
+    - stylelint
+    - prettier
+    - markdownlint
+    - .mcp.json
+    - etc.
+  - The AI-harness setup must follow the sibling repository, EnerQi:
+    - documentation structure
+    - add all relevant .claude agents/skills/rules
+    - add all relevant MCP servers
+    - add all relevant impl/tech documentation
 - self-learning portal with flashcards, Anki-like
   - user is presented the card and must recall the answer before flipping it
   - user can mark the card as known, unknown, etc. after flipping it; depending how well it went, it will come for repetition sooner
